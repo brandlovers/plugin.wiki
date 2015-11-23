@@ -40,7 +40,8 @@ O Plugin do Brand Lovers pode ser instalado manualmente. O código fonte está d
 O plugin (arquivo .js) está armazenado em servidores de alta capacidade espalhadas pelo globo. Esta rede de servidores é capaz de suportar milhares de conexões por segundo. Esta tecnologia permite que o plugin do BrandLovers seja carregado com grande velocidade sem impactar o conteúdo do seu site, tudo isto sem complicar os requisitos técnicos no seu site. (se você tem curiosidade como isto funciona veja aqui CDN)
 
 ## FAQ
-1. O que é um identificador BL:product ?
+* O que é um identificador **BL:product** ?
+
 Normalmente você não precisa definir este atributo. O plugin do Brand Lovers irá detectar o conteúdo do seu site com base na sua URL e mostrar o conteúdo correto.
 
 Caso você queira mostrar comentários de diferentes produtos em uma mesma página você pode usar o BL:Product ID para diferenciar o conteúdo.
