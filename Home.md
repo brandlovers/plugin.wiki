@@ -7,17 +7,14 @@ O plug-in enriquece o conteúdo das suas páginas, e-commerce ou blog e ajuda se
 ## Como instalar o Brand Lovers Plugin
 Para instalar o plugin bastam algumas linhas de código em duas etapas. Veja Abaixo como instalar:
 
-1. Copie e cole o código abaixo e insira no final da sua página, logo acima do metatag: `</html>`. Se você tem várias páginas em seu site ou vários produtos você pode inserir o código abaixo no seu template principal. Não há problema em carregar o plugin no seu template principal já que o plugin somente é ativado nas páginas com conteúdo.
+1. Copie e cole o código abaixo e insira no final da sua página, logo acima do metatag: `</html>`. Se você tem várias páginas em seu site ou vários produtos você pode inserir o código abaixo no seu template principal. Não há problema em carregar o plugin no seu template principal já que o plugin somente é ativado nas páginas com conteúdo. Nota: Copie e instale o plugin usando o código abaixo. Lembre-se de incluir o atributo **sync** o qual permite que o plugin seja carregado mais rapidamente.
 
      `<!-- Brand Lovers Plugin -->
       <script type="text/javascript" src="//api.brandlovers.com/v1/plugin.js" async></script>`
 
-
-Nota: Copie e instale o plugin usando o código acima. Lembre-se de incluir o atributo ‘sync’ o qual permite que o plugin seja carregado mais rapidamente.
-
 2. No local onde você gostaria de inserir os comentários do Brand Lovers insira o código abaixo. O Plugin irá automaticamente inserir o conteúdo do Brand Lovers no elemento <div> abaixo. Considere que este campo como uma marcação.
 
-    <div class="bl-comment">
+    `<div class="bl-comment">`
 
 ## Opções avançadas – Customizando o plugin
 Você pode passar este código várias vezes em uma mesma página
@@ -25,8 +22,8 @@ Você pode passar este código várias vezes em uma mesma página
 ## Localização
 Não se preocupe o plugin suporta localização. O plugin irá detectar a linguagem do usuário e mostrar o conteúdo no seu idioma nativo.
 
-Comentários diretamente do seu site. Para realizar comentários diretamente do seu site é necessário fazer login com uma conta do Brand Lovers ou criar uma nova conta na hora
-
+##Comentários diretamente do seu site. 
+Para realizar comentários diretamente do seu site é necessário fazer login com uma conta do Brand Lovers ou criar uma nova conta na hora
 
 
 ## Word Press Widget
