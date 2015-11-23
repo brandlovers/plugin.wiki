@@ -25,14 +25,9 @@ Você pode passar este código `<div class="bl-comment">` várias vezes em uma m
 ## Localização
 Não se preocupe o plugin suporta localização. O plugin irá detectar a linguagem do usuário e mostrar o conteúdo no seu idioma nativo.
 
-##Comentários diretamente do seu site. 
+##Comentários diretamente do seu site 
 Para realizar comentários diretamente do seu site é necessário fazer login com uma conta do Brand Lovers ou criar uma nova conta na hora
 
-
-## Word Press Widget
-Para reduzir tráfego no servidor do Brand Lovers o arquivo Java script master somente consulta o servidor de backend se forem encontrados tags de marcação.
-
-Para reduzir processamento no servidor Brand Lovers a versão em HTML das páginas é chacheada. Somente quando existe um novo comentário
 
 ## Word Press Widget – Instalação manual
 Este procedimento é opcional e se destina a usuários avançados.
