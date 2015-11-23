@@ -1,6 +1,6 @@
 # Brand Lovers Plugin 
 
-O Brand lovers Plugin permite que você mostre, em tempo real, avaliações e comentários do Brand Lovers no seu blog, e-commerce ou página corporativa. Bastam algumas linhas de código HTML e pronto. Não é necessário alterações no seu servidor para começar!
+O Brand lovers Plugin permite que você mostre, em tempo real, avaliações e comentários do [Brand Lovers](https://brandlovers.com) no seu blog, e-commerce ou página corporativa. Bastam algumas linhas de código HTML e pronto. Não é necessário alterações no seu servidor para começar!
 
 O plug-in enriquece o conteúdo das suas páginas, e-commerce ou blog e ajuda seus clientes com conteúdo relevante sobre produtos. Tudo isto diretamente no seu site usando os dados do BrandLovers em tempo real e com mínimo esforço para instalação. O plugin também contém as ferramentas de moderação e classificação de relevância de comentários.
 
