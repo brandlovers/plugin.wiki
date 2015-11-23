@@ -1,13 +1,13 @@
 # Brand Lovers Plugin 
 
-Brand Lovers LogoO Brand lovers Plugin permite que você mostre, em tempo real, avaliações e comentários do Brand Lovers no seu blog, e-commerce ou página corporativa. Bastam algumas linhas de código HTML e pronto. Não é necessário alterações no seu servidor para começar!
+O Brand lovers Plugin permite que você mostre, em tempo real, avaliações e comentários do Brand Lovers no seu blog, e-commerce ou página corporativa. Bastam algumas linhas de código HTML e pronto. Não é necessário alterações no seu servidor para começar!
 
 O plug-in enriquece o conteúdo das suas páginas, e-commerce ou blog e ajuda seus clientes com conteúdo relevante sobre produtos. Tudo isto diretamente no seu site usando os dados do BrandLovers em tempo real e com mínimo esforço para instalação. O plugin também contém as ferramentas de moderação e classificação de relevância de comentários.
 
 ## Como instalar o Brand Lovers Plugin
 Para instalar o plugin bastam algumas linhas de código em duas etapas. Veja Abaixo como instalar:
 
-### 1.Copie e cole o código abaixo e insira no final da sua página, logo acima do metatag: `</html>`. Se você tem várias páginas em seu site ou vários produtos você pode inserir o código abaixo no seu template principal. Não há problema em carregar o plugin no seu template principal já que o plugin somente é ativado nas páginas com conteúdo.
+1. Copie e cole o código abaixo e insira no final da sua página, logo acima do metatag: `</html>`. Se você tem várias páginas em seu site ou vários produtos você pode inserir o código abaixo no seu template principal. Não há problema em carregar o plugin no seu template principal já que o plugin somente é ativado nas páginas com conteúdo.
 
 `<!-- Brand Lovers Plugin -->`
 `<script type="text/javascript" src="//api.brandlovers.com/v1/plugin.js" async></script>`
@@ -15,7 +15,7 @@ Para instalar o plugin bastam algumas linhas de código em duas etapas. Veja Aba
 
 Nota: Copie e instale o plugin usando o código acima. Lembre-se de incluir o atributo ‘sync’ o qual permite que o plugin seja carregado mais rapidamente.
 
-### 2. No local onde você gostaria de inserir os comentários do Brand Lovers insira o código abaixo. O Plugin irá automaticamente inserir o conteúdo do Brand Lovers no elemento <div> abaixo. Considere que este campo como uma marcação.
+2. No local onde você gostaria de inserir os comentários do Brand Lovers insira o código abaixo. O Plugin irá automaticamente inserir o conteúdo do Brand Lovers no elemento <div> abaixo. Considere que este campo como uma marcação.
 
 `<div class="bl-comment">`
 Opções avançadas – Customizando o plugin
