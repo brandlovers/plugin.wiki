@@ -9,8 +9,8 @@ Para instalar o plugin bastam algumas linhas de código em duas etapas. Veja Aba
 
 1. Copie e cole o código abaixo e insira no final da sua página, logo acima do metatag: `</html>`. Se você tem várias páginas em seu site ou vários produtos você pode inserir o código abaixo no seu template principal. Não há problema em carregar o plugin no seu template principal já que o plugin somente é ativado nas páginas com conteúdo.
 
-     <!-- Brand Lovers Plugin -->
-     <script type="text/javascript" src="//api.brandlovers.com/v1/plugin.js" async></script>
+`    <!-- Brand Lovers Plugin -->
+     <script type="text/javascript" src="//api.brandlovers.com/v1/plugin.js" async></script>`
 
 
 Nota: Copie e instale o plugin usando o código acima. Lembre-se de incluir o atributo ‘sync’ o qual permite que o plugin seja carregado mais rapidamente.
