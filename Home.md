@@ -9,45 +9,46 @@ Para instalar o plugin bastam algumas linhas de código em duas etapas. Veja Aba
 
 1. Copie e cole o código abaixo e insira no final da sua página, logo acima do metatag: `</html>`. Se você tem várias páginas em seu site ou vários produtos você pode inserir o código abaixo no seu template principal. Não há problema em carregar o plugin no seu template principal já que o plugin somente é ativado nas páginas com conteúdo.
 
-    <!-- Brand Lovers Plugin -->
-    <script type="text/javascript" src="//api.brandlovers.com/v1/plugin.js" async></script>
+     <!-- Brand Lovers Plugin -->
+     <script type="text/javascript" src="//api.brandlovers.com/v1/plugin.js" async></script>
 
 
 Nota: Copie e instale o plugin usando o código acima. Lembre-se de incluir o atributo ‘sync’ o qual permite que o plugin seja carregado mais rapidamente.
 
 2. No local onde você gostaria de inserir os comentários do Brand Lovers insira o código abaixo. O Plugin irá automaticamente inserir o conteúdo do Brand Lovers no elemento <div> abaixo. Considere que este campo como uma marcação.
 
-`<div class="bl-comment">`
-Opções avançadas – Customizando o plugin
+    <div class="bl-comment">
+
+## Opções avançadas – Customizando o plugin
 Você pode passar este código várias vezes em uma mesma página
 
-Localização
+## Localização
 Não se preocupe o plugin suporta localização. O plugin irá detectar a linguagem do usuário e mostrar o conteúdo no seu idioma nativo.
 
 Comentários diretamente do seu site. Para realizar comentários diretamente do seu site é necessário fazer login com uma conta do Brand Lovers ou criar uma nova conta na hora
 
 
 
-Word Press Widget
+## Word Press Widget
 Para reduzir tráfego no servidor do Brand Lovers o arquivo Java script master somente consulta o servidor de backend se forem encontrados tags de marcação.
 
 Para reduzir processamento no servidor Brand Lovers a versão em HTML das páginas é chacheada. Somente quando existe um novo comentário
 
-Word Press Widget – Instalação manual
+## Word Press Widget – Instalação manual
 Este procedimento é opcional e se destina a usuários avançados.
 
 O Plugin do Brand Lovers pode ser instalado manualmente. O código fonte está disponível em: https://github.com/brandlovers/wordpress-plugin
 
-Performance e velocidade
+## Performance e velocidade
 O plugin (arquivo .js) está armazenado em servidores de alta capacidade espalhadas pelo globo. Esta rede de servidores é capaz de suportar milhares de conexões por segundo. Esta tecnologia permite que o plugin do BrandLovers seja carregado com grande velocidade sem impactar o conteúdo do seu site, tudo isto sem complicar os requisitos técnicos no seu site. (se você tem curiosidade como isto funciona veja aqui CDN)
 
-FAQ
-O que é um identificador BL:product ?
+## FAQ
+1. O que é um identificador BL:product ?
 Normalmente você não precisa definir este atributo. O plugin do Brand Lovers irá detectar o conteúdo do seu site com base na sua URL e mostrar o conteúdo correto.
 
 Caso você queira mostrar comentários de diferentes produtos em uma mesma página você pode usar o BL:Product ID para diferenciar o conteúdo.
 
 Um identificador BL é uma string exclusiva gerada pelo Brand Lovers que identifica unicamente cada produto, esta string é usada para procurar reviews e comentários na plataforma do Brand Lovers.
 
- Ajuda com o Plugin do Brand Lovers
+## Ajuda com o Plugin do Brand Lovers
 Precisa de ajuda? Algo não ficou claro? Estamos sempre prontos para ajudar, basta enviar um email para: plugin-help@brandlovers.com
